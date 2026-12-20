@@ -1,0 +1,8 @@
+[project]
+name = "commit-linter"
+version = "1.0.0"
+description = "commit-linter"
+requires-python = ">=3.9"
+
+[tool.ruff]
+line-length = 100
